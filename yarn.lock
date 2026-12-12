@@ -2167,10 +2167,10 @@ pkg-dir@^4.2.0:
   dependencies:
     find-up "^4.0.0"
 
-postgres@3.3.2:
-  version "3.3.2"
-  resolved "https://registry.yarnpkg.com/postgres/-/postgres-3.3.2.tgz#91f2e209e4a08ca7101eb7178734e4c0e4d23eb3"
-  integrity sha512-NaPqFpUC6C7aCQkJXLvuO/3RKNKL4en8opY53YrcXK3//xXra6CZ2qX6290lxuQ1dW1LbRGYCmsawRlCxSBonQ==
+postgres@3.4.11:
+  version "3.4.11"
+  resolved "https://registry.yarnpkg.com/postgres/-/postgres-3.4.11.tgz#ed2f0e431884974d750c3872fe3042736a75b5e4"
+  integrity sha512-Nq+91BoO4YpEuINyPO+Vq61gyZSqLnhYxxlmTM4yFnJNljC8awbwLlIfUyWlLFLb05Vkx3pPfv6FSvCu/CA2CA==
 
 pretty-format@^28.1.3:
   version "28.1.3"
